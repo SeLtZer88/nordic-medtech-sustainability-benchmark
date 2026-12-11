@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+~$*.xlsx
+~$*.pptx
+.DS_Store
